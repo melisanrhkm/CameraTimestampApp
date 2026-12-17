@@ -27,15 +27,21 @@ Ambil foto dengan tanggal, waktu, lokasi GPS, dan cuaca langsung pada gambar.
 - 💾 Simpan ke galeri atau gunakan menu berbagi sebagai alternatif
 - 🔄 Perbarui informasi lokasi dan cuaca
 
-## 📷 Contoh hasil foto
+## 📷 Tampilan aplikasi
 
-Letakkan foto hasil aplikasi di **`screenshots/hasil-foto-watermark.jpg`**. Setelah file ditambahkan, gambar akan tampil di sini:
+### Layar kamera
 
-<p align="center">
-  <img src="./screenshots/hasil-foto-watermark.jpg" alt="Contoh foto dengan watermark Camera Timestamp" width="360" />
-</p>
+![Screenshot layar kamera Camera Timestamp](assets/images/Screenshot_20261217_150938_Expo%20Go.jpg)
 
-Folder `screenshots` sudah disiapkan. Gunakan nama file `hasil-foto-watermark.jpg` agar README menampilkan foto secara otomatis di GitHub.
+### Preview dengan watermark
+
+![Screenshot preview foto dengan watermark](assets/images/Screenshot_20261217_135549_Expo%20Go.jpg)
+
+### Hasil foto
+
+Foto berikut adalah hasil JPG dengan watermark yang sudah menyatu pada gambar:
+
+![Hasil foto dengan watermark tanggal, lokasi, koordinat, dan cuaca](assets/images/IMG-20261217-WA0092.jpg)
 
 ## 🧰 Teknologi
 
