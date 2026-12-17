@@ -1,56 +1,76 @@
-# Welcome to your Expo app 👋
+<div align="center">
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+# 📷 Camera Timestamp
 
-## Get started
+### Weather & Location
 
-1. Install dependencies
+Ambil foto dengan tanggal, waktu, lokasi GPS, dan cuaca langsung pada gambar.
 
-   ```bash
-   npm install
-   ```
+![Expo SDK 58](https://img.shields.io/badge/Expo-SDK%2058-000020?logo=expo&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-0.88-61DAFB?logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-6.x-3178C6?logo=typescript&logoColor=white)
+![Expo Router](https://img.shields.io/badge/Navigation-Expo%20Router-000020?logo=expo&logoColor=white)
 
-2. Start the app
+</div>
 
-   ```bash
-   npx expo start
-   ```
+## ✨ Tentang aplikasi
 
-In the output, you'll find options to open the app in a
+**Camera Timestamp – Weather & Location** adalah aplikasi kamera mobile berbasis Expo. Foto preview diberi watermark berisi informasi saat pengambilan, lalu dapat disimpan atau dibagikan sebagai JPG.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+### Fitur
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+- 📸 Kamera belakang dengan pilihan kamera depan/belakang
+- 🕒 Tanggal dan waktu pengambilan foto
+- 📍 Koordinat GPS dan nama lokasi dari reverse geocoding
+- 🌤️ Temperatur dan kondisi cuaca dari [Open-Meteo](https://open-meteo.com/)
+- 🖼️ Watermark menyatu dengan foto hasil capture
+- 💾 Simpan ke galeri atau gunakan menu berbagi sebagai alternatif
+- 🔄 Perbarui informasi lokasi dan cuaca
 
-## Get a fresh project
+## 📷 Contoh hasil foto
 
-When you're ready, run:
+Letakkan foto hasil aplikasi di **`screenshots/hasil-foto-watermark.jpg`**. Setelah file ditambahkan, gambar akan tampil di sini:
+
+<p align="center">
+  <img src="./screenshots/hasil-foto-watermark.jpg" alt="Contoh foto dengan watermark Camera Timestamp" width="360" />
+</p>
+
+Folder `screenshots` sudah disiapkan. Gunakan nama file `hasil-foto-watermark.jpg` agar README menampilkan foto secara otomatis di GitHub.
+
+## 🧰 Teknologi
+
+| Teknologi | Penggunaan |
+| --- | --- |
+| React Native + TypeScript | Aplikasi mobile |
+| Expo SDK 58 | Runtime dan modul native |
+| Expo Router | Navigasi aplikasi |
+| `expo-camera` | Preview kamera dan pengambilan foto |
+| `expo-location` | GPS dan reverse geocoding |
+| Open-Meteo | Data temperatur dan cuaca tanpa API key |
+| `expo-media-library` | Penyimpanan foto |
+| `expo-sharing` | Alternatif berbagi JPG |
+| `react-native-view-shot` | Capture foto beserta watermark |
+
+## 🚀 Menjalankan aplikasi
 
 ```bash
-npm run reset-project
+npm install
+npx expo start -c
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+Buka proyek dengan **Expo Go** di perangkat Android/iOS atau jalankan emulator dari terminal Expo.
 
-### Other setup steps
+## 📱 Cara mencoba
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+1. Izinkan akses kamera dan lokasi saat diminta.
+2. Tunggu informasi lokasi dan cuaca tampil di layar kamera.
+3. Ganti kamera depan/belakang bila diperlukan, lalu ambil foto.
+4. Periksa preview dan watermark pada foto.
+5. Tekan **Simpan / Bagikan**.
+6. Jika penyimpanan langsung tidak diizinkan Expo Go, pilih aplikasi Photos/Gallery dari menu berbagi dan selesaikan penyimpanan di aplikasi tersebut.
 
-## Learn more
+> **Catatan Expo Go Android:** izin media dapat berbeda menurut versi Android dan Expo Go. Jika simpan langsung ditolak, aplikasi membuka share sheet. Menu berbagi tidak otomatis menyimpan foto; pilih aplikasi tujuan yang mendukung penyimpanan gambar.
 
-To learn more about developing your project with Expo, look at the following resources:
+## 🔐 Izin aplikasi
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Deskripsi izin kamera, lokasi, dan galeri dikonfigurasi dalam [`app.json`](./app.json). Cuaca diambil dari Open-Meteo dan tidak memerlukan API key.
